@@ -14,10 +14,10 @@ smart split navigation and resizing inside herdr-app terminals from Neovim.
 ## Requirements
 
 - [Neovim](https://neovim.io/) >= 0.10
-- [smart-splits.nvim](https://github.com/mrjones2014/smart-splits.nvim)
+- [smart-splits.nvim](https://github.com/mrjones2014/smart-splits.nvim) >= 3.0.0
 - [herdr-app](https://github.com/adriankarlen/herdr-app) installed and on your
   `$PATH`
-- [`hc`](https://github.com/adriankarlen/herdr-app) (herdr client) installed and
+- [`hc`](https://github.com/adriankarlen/herdr-app) (herdr core) installed and
   on your `$PATH`
 
 ## Installation
