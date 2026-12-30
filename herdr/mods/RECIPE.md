@@ -22,9 +22,9 @@ them running Neovim.
 
 ## How it behaves
 
-Eight commands, each bound to a key in `keys.json`'s `terminal` section. The
-bound key is also what gets sent to Neovim/Vim when focused, and what falls back
-to the terminal when Herdr has nothing to act on.
+Eight commands, each bound to a key in `keys.json`'s `global` section. The bound
+key is also what gets sent to Neovim/Vim when focused, and what falls back to
+the terminal when Herdr has nothing to act on.
 
 | Focused program   | What happens                                                                                  |
 | ----------------- | --------------------------------------------------------------------------------------------- |
@@ -76,7 +76,7 @@ Layout block to add to any layout (e.g. `layouts/main.json`):
 }
 ```
 
-keys.json snippet — merge into the `terminal` section; do not replace keys the
+keys.json snippet — merge into the `global` section; do not replace keys the
 person already uses:
 
 ```json
