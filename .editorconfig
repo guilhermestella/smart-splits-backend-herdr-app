@@ -1,0 +1,7 @@
+root = true
+
+[*.lua]
+max_line_length = 80
+
+[*.md]
+max_line_length = 80
