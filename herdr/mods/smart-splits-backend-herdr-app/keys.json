@@ -1,0 +1,12 @@
+{
+  "global": {
+    "ctrl-h": "smart-splits-backend-herdr-app.move-left",
+    "ctrl-j": "smart-splits-backend-herdr-app.move-down",
+    "ctrl-k": "smart-splits-backend-herdr-app.move-up",
+    "ctrl-l": "smart-splits-backend-herdr-app.move-right",
+    "alt-h": "smart-splits-backend-herdr-app.resize-left",
+    "alt-j": "smart-splits-backend-herdr-app.resize-down",
+    "alt-k": "smart-splits-backend-herdr-app.resize-up",
+    "alt-l": "smart-splits-backend-herdr-app.resize-right"
+  }
+}
