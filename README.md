@@ -70,6 +70,22 @@ to the `herdr-app` CLI:
 - **health** — runs detect and a `herdr-app status` call to report backend
   health.
 
+## Testing
+
+The plugin uses [mini.test](https://github.com/echasnovski/mini.nvim) for unit
+tests. Tests mock `vim.system` and `vim.fn.executable` so no real `herdr-app` or
+`hc` processes are spawned.
+
+Run the test suite:
+
+```sh
+make test
+```
+
+This installs `mini.nvim` into `.test-deps/` (gitignored) and runs the specs
+headlessly with Neovim. Tests are also run on every push and pull request via
+GitHub Actions against Neovim stable and nightly.
+
 ## License
 
 [MIT](LICENSE)
